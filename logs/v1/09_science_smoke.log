@@ -1,0 +1,74 @@
+0 of 400 simulated signals non-finite, dropped
+0 of 100 simulated signals non-finite, dropped
+{
+ "event": {
+  "agnostic HLV": -3.386229991912842,
+  "agnostic HL": -3.3774831295013428,
+  "superradiance HLV": 1.1517564058303833,
+  "superradiance HL": -0.2466488629579544
+ },
+ "null": {
+  "agnostic HLV": {
+   "realisations": 1200,
+   "median": -3.2083497047424316,
+   "fap": 0.58,
+   "fap_error": 0.0219848432637882
+  },
+  "agnostic HL": {
+   "realisations": 1200,
+   "median": -3.4109067916870117,
+   "fap": 0.48,
+   "fap_error": 0.02
+  },
+  "superradiance HLV": {
+   "realisations": 1200,
+   "median": -2.0923280715942383,
+   "fap": 0.014166666666666666,
+   "fap_error": 0.003435921354681384
+  },
+  "superradiance HL": {
+   "realisations": 1200,
+   "median": -2.231020927429199,
+   "fap": 0.0525,
+   "fap_error": 0.006614378277661477
+  }
+ },
+ "power": {
+  "agnostic HLV": {
+   "above_null_90": 0.6,
+   "above_null_99": 0.15,
+   "cloud_median": -1.5220829248428345
+  },
+  "agnostic HL": {
+   "above_null_90": 0.66,
+   "above_null_99": 0.15,
+   "cloud_median": -1.5247352123260498
+  },
+  "superradiance HLV": {
+   "above_null_90": 0.87,
+   "above_null_99": 0.43,
+   "cloud_median": 1.2318384647369385
+  },
+  "superradiance HL": {
+   "above_null_90": 0.92,
+   "above_null_99": 0.47,
+   "cloud_median": 1.1729565858840942
+  }
+ },
+ "virgo_slides": {
+  "agnostic": {
+   "slides": 4120,
+   "event_rise": -0.008746862411499023,
+   "median_rise": -0.0802375078201294,
+   "p": 0.17475728155339806,
+   "p_error": 0.0065128193519411355
+  },
+  "superradiance": {
+   "slides": 4120,
+   "event_rise": 1.3984052687883377,
+   "median_rise": 1.1329773664474487,
+   "p": 0.14854368932038836,
+   "p_error": 0.006004522755753874
+  }
+ }
+}
