@@ -1,0 +1,6 @@
+/mnt/q/gw_evidence_net/models/agnostic_HL_s0.pt: network ln B at noise-free SNR 10-16, one Gaussian-noise draw each
+  vacuum                 n= 15561  10/50/90%:  -5.26  -3.98  -2.13
+  injection-like clouds  n=   146  10/50/90%:  -3.39  -1.02   2.97
+  all clouds             n=  9414  10/50/90%:   1.07   7.99  10.39
+  AUC injection-like clouds vs vacuum: 0.882
+  AUC all clouds vs vacuum: 0.985

@@ -1,0 +1,15 @@
+agnostic HLV seed 1: 770000 training signals (200000 from the loud set, weights 0.57-1.35, mean 1.000; 0 non-finite, weight 0) and 30000 validation signals, basis 400, real noise segments per detector (validation) [3482, 5490, 4120]
+templates: 512 simulated signals in 6 bands, edges [20.0, 51.1, 68.5, 87.5, 119.4, 190.4, 1024.0] Hz
+epoch 5: train loss 0.5779, validation loss 0.5770 (Gaussian noise), 0.5801 (real noise), 1.9 min
+epoch 10: train loss 0.5636, validation loss 0.5632 (Gaussian noise), 0.5636 (real noise), 3.7 min
+epoch 15: train loss 0.5560, validation loss 0.5572 (Gaussian noise), 0.5575 (real noise), 5.6 min
+epoch 20: train loss 0.5517, validation loss 0.5528 (Gaussian noise), 0.5528 (real noise), 7.5 min
+epoch 25: train loss 0.5480, validation loss 0.5491 (Gaussian noise), 0.5496 (real noise), 9.4 min
+epoch 30: train loss 0.5434, validation loss 0.5476 (Gaussian noise), 0.5484 (real noise), 11.2 min
+epoch 35: train loss 0.5422, validation loss 0.5452 (Gaussian noise), 0.5442 (real noise), 13.1 min
+epoch 40: train loss 0.5397, validation loss 0.5435 (Gaussian noise), 0.5426 (real noise), 14.9 min
+epoch 45: train loss 0.5376, validation loss 0.5406 (Gaussian noise), 0.5402 (real noise), 16.8 min
+epoch 50: train loss 0.5362, validation loss 0.5396 (Gaussian noise), 0.5391 (real noise), 18.7 min
+epoch 55: train loss 0.5353, validation loss 0.5388 (Gaussian noise), 0.5386 (real noise), 20.5 min
+epoch 60: train loss 0.5349, validation loss 0.5388 (Gaussian noise), 0.5385 (real noise), 22.4 min
+saved /mnt/q/gw_evidence_net/models/injections/agnostic_HLV_s1.pt

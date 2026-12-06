@@ -1,0 +1,98 @@
+--- box
+"injections"
+--- corrections
+{
+ "mass_cut_offset": 0.18037265713322143,
+ "box_agnostic": -0.07761299968560698,
+ "agnostic": 0.10275965744761445,
+ "box_superradiance": -0.08861495530866781,
+ "superradiance": 0.09175770182455362
+}
+--- calibration
+{
+ "agnostic HLV": {
+  "networks": 3,
+  "validation_samples": 30000,
+  "gaussian": {
+   "coverage_chi2_per_bin": 0.8477040907606316,
+   "loud_samples": 5752,
+   "loud_coverage_chi2_per_bin": 0.8228160180453286,
+   "seed_spread_median": 0.13654714822769165,
+   "seed_spread_90": 0.397047221660614
+  },
+  "real": {
+   "coverage_chi2_per_bin": 2.3536684532265184,
+   "loud_samples": 16745,
+   "loud_coverage_chi2_per_bin": 1.5595486050674692,
+   "seed_spread_median": 0.1327691227197647,
+   "seed_spread_90": 0.38585999608039856
+  }
+ },
+ "agnostic HL": {
+  "networks": 3,
+  "validation_samples": 30000,
+  "gaussian": {
+   "coverage_chi2_per_bin": 0.8086188347769288,
+   "loud_samples": 4409,
+   "loud_coverage_chi2_per_bin": 0.7534441497252276,
+   "seed_spread_median": 0.12622393667697906,
+   "seed_spread_90": 0.3689076602458954
+  },
+  "real": {
+   "coverage_chi2_per_bin": 1.5848392919744234,
+   "loud_samples": 15205,
+   "loud_coverage_chi2_per_bin": 1.1092195598799006,
+   "seed_spread_median": 0.1200181096792221,
+   "seed_spread_90": 0.3588504493236542
+  }
+ }
+}
+--- injections
+{
+ "agnostic HL": {
+  "injections": 59,
+  "reliable": 48,
+  "median_difference": -0.3013192695370621,
+  "rms_difference": 2.198784190705714,
+  "correlation": 0.748159880686635,
+  "slope": 0.4428538027685021,
+  "slope_err": 0.05790820182858595,
+  "vacuum": {
+   "n": 38,
+   "median_difference": -0.09837662639272482,
+   "rms_difference": 1.447297761053034,
+   "correlation": 0.4085768343340818
+  },
+  "cloud": {
+   "n": 10,
+   "median_difference": -3.3453986935705746,
+   "rms_difference": 3.904686943694816,
+   "correlation": 0.6141145932026986
+  }
+ },
+ "agnostic HLV": {
+  "injections": 59,
+  "reliable": 45,
+  "median_difference": -0.3338897941965393,
+  "rms_difference": 2.387793106027978,
+  "correlation": 0.6536901451497965,
+  "slope": 0.3258800624233075,
+  "slope_err": 0.057532218297296385,
+  "vacuum": {
+   "n": 36,
+   "median_difference": -0.06033867481623567,
+   "rms_difference": 1.6419660648962813,
+   "correlation": 0.16458997391713293
+  },
+  "cloud": {
+   "n": 9,
+   "median_difference": -3.4259891866191223,
+   "rms_difference": 4.209936977306166,
+   "correlation": 0.7022173586145904
+  }
+ }
+}
+--- vetoed_injections
+[
+ "vacuum inj028"
+]

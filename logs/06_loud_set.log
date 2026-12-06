@@ -1,0 +1,9 @@
+vacuum block 0: 50000 signals in 351 s
+vacuum block 1: 50000 signals in 383 s
+done
+agnostic block 0: 50000 signals in 372 s
+agnostic block 1: 50000 signals in 368 s
+done
+superradiance block 0: 50000 signals in 464 s
+superradiance block 1: 50000 signals in 458 s
+done

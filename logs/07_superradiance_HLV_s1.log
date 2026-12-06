@@ -1,0 +1,15 @@
+superradiance HLV seed 1: 770000 training signals (200000 from the loud set, weights 0.00-1.35, mean 1.000; 1 non-finite, weight 0) and 30000 validation signals, basis 400, real noise segments per detector (validation) [3482, 5490, 4120]
+templates: 512 simulated signals in 6 bands, edges [20.0, 45.9, 62.8, 79.2, 106.2, 168.6, 1024.0] Hz
+epoch 5: train loss 0.6329, validation loss 0.6324 (Gaussian noise), 0.6314 (real noise), 1.9 min
+epoch 10: train loss 0.6195, validation loss 0.6180 (Gaussian noise), 0.6176 (real noise), 3.7 min
+epoch 15: train loss 0.6136, validation loss 0.6121 (Gaussian noise), 0.6144 (real noise), 5.5 min
+epoch 20: train loss 0.6084, validation loss 0.6078 (Gaussian noise), 0.6089 (real noise), 7.4 min
+epoch 25: train loss 0.6060, validation loss 0.6042 (Gaussian noise), 0.6066 (real noise), 9.2 min
+epoch 30: train loss 0.6022, validation loss 0.6022 (Gaussian noise), 0.6038 (real noise), 11.1 min
+epoch 35: train loss 0.6003, validation loss 0.5995 (Gaussian noise), 0.6010 (real noise), 12.9 min
+epoch 40: train loss 0.5982, validation loss 0.5989 (Gaussian noise), 0.6004 (real noise), 14.7 min
+epoch 45: train loss 0.5965, validation loss 0.5971 (Gaussian noise), 0.5984 (real noise), 16.6 min
+epoch 50: train loss 0.5951, validation loss 0.5958 (Gaussian noise), 0.5977 (real noise), 18.5 min
+epoch 55: train loss 0.5947, validation loss 0.5952 (Gaussian noise), 0.5971 (real noise), 20.3 min
+epoch 60: train loss 0.5947, validation loss 0.5953 (Gaussian noise), 0.5971 (real noise), 22.1 min
+saved /mnt/q/gw_evidence_net/models/superradiance_HLV_s1.pt

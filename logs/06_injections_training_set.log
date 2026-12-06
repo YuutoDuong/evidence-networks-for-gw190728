@@ -1,0 +1,14 @@
+vacuum block 0: 50000 signals in 388 s
+vacuum block 1: 50000 signals in 382 s
+vacuum block 2: 50000 signals in 370 s
+vacuum block 3: 50000 signals in 382 s
+vacuum block 4: 50000 signals in 380 s
+vacuum block 5: 50000 signals in 388 s
+done
+agnostic block 0: 50000 signals in 441 s
+agnostic block 1: 50000 signals in 459 s
+agnostic block 2: 50000 signals in 440 s
+agnostic block 3: 50000 signals in 453 s
+agnostic block 4: 50000 signals in 438 s
+agnostic block 5: 50000 signals in 454 s
+done

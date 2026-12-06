@@ -1,0 +1,33 @@
+vacuum block 0: 50000 signals shifted in 10 s
+vacuum block 1: 50000 signals shifted in 11 s
+vacuum block 2: 50000 signals shifted in 11 s
+vacuum block 3: 50000 signals shifted in 11 s
+vacuum block 4: 50000 signals shifted in 11 s
+vacuum block 5: 50000 signals shifted in 11 s
+vacuum block 6: 50000 signals shifted in 10 s
+vacuum block 7: 50000 signals shifted in 10 s
+vacuum block 8: 50000 signals shifted in 10 s
+vacuum block 9: 50000 signals shifted in 10 s
+vacuum: converted vs direct simulation, relative error median 3.3e-04, max 7.1e-04
+agnostic block 0: 50000 signals shifted in 11 s
+agnostic block 1: 50000 signals shifted in 11 s
+agnostic block 2: 50000 signals shifted in 11 s
+agnostic block 3: 50000 signals shifted in 10 s
+agnostic block 4: 50000 signals shifted in 10 s
+agnostic block 5: 50000 signals shifted in 11 s
+agnostic block 6: 50000 signals shifted in 11 s
+agnostic block 7: 50000 signals shifted in 11 s
+agnostic block 8: 50000 signals shifted in 11 s
+agnostic block 9: 50000 signals shifted in 11 s
+agnostic: converted vs direct simulation, relative error median 3.7e-04, max 5.4e-03
+superradiance block 0: 50000 signals shifted in 11 s
+superradiance block 1: 50000 signals shifted in 11 s
+superradiance block 2: 50000 signals shifted in 11 s
+superradiance block 3: 50000 signals shifted in 11 s
+superradiance block 4: 50000 signals shifted in 11 s
+superradiance block 5: 50000 signals shifted in 11 s
+superradiance block 6: 50000 signals shifted in 11 s
+superradiance block 7: 50000 signals shifted in 11 s
+superradiance block 8: 50000 signals shifted in 11 s
+superradiance block 9: not in the old set; 06 will simulate it in the new box
+superradiance: converted vs direct simulation, relative error median 3.2e-04, max 1.6e-03

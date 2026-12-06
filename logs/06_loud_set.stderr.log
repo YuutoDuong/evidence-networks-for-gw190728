@@ -1,0 +1,4 @@
+/mnt/q/gw_evidence_net/scripts/sim.py:246: RuntimeWarning: overflow encountered in cast
+  return np.stack([P @ w.astype(np.complex64) for P, w in zip(self.proj, self.whitened(params, env))])
+/mnt/q/gw_evidence_net/scripts/sim.py:246: RuntimeWarning: invalid value encountered in matmul
+  return np.stack([P @ w.astype(np.complex64) for P, w in zip(self.proj, self.whitened(params, env))])

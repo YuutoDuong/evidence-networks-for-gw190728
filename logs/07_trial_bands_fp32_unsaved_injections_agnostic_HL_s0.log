@@ -1,0 +1,22 @@
+agnostic HL seed 0: 770000 training signals (200000 from the loud set, weights 0.57-1.35, mean 1.000; 0 non-finite, weight 0) and 30000 validation signals, basis 400, real noise segments per detector (validation) [3482, 5490]
+templates: 512 simulated signals in 6 bands, edges [20.0, 51.6, 70.0, 91.0, 124.5, 199.9, 1024.0] Hz
+epoch 5: train loss 0.5709, validation loss 0.5707 (Gaussian noise), 0.5703 (real noise), 2.6 min
+epoch 10: train loss 0.5586, validation loss 0.5541 (Gaussian noise), 0.5568 (real noise), 5.3 min
+epoch 15: train loss 0.5531, validation loss 0.5500 (Gaussian noise), 0.5531 (real noise), 7.9 min
+epoch 20: train loss 0.5474, validation loss 0.5452 (Gaussian noise), 0.5479 (real noise), 10.6 min
+epoch 25: train loss 0.5449, validation loss 0.5424 (Gaussian noise), 0.5456 (real noise), 13.2 min
+epoch 30: train loss 0.5417, validation loss 0.5402 (Gaussian noise), 0.5426 (real noise), 15.9 min
+epoch 35: train loss 0.5392, validation loss 0.5383 (Gaussian noise), 0.5417 (real noise), 18.5 min
+epoch 40: train loss 0.5377, validation loss 0.5347 (Gaussian noise), 0.5386 (real noise), 21.2 min
+epoch 45: train loss 0.5353, validation loss 0.5339 (Gaussian noise), 0.5370 (real noise), 23.8 min
+epoch 50: train loss 0.5345, validation loss 0.5332 (Gaussian noise), 0.5362 (real noise), 26.4 min
+epoch 55: train loss 0.5336, validation loss 0.5328 (Gaussian noise), 0.5356 (real noise), 29.0 min
+epoch 60: train loss 0.5338, validation loss 0.5327 (Gaussian noise), 0.5356 (real noise), 31.7 min
+Traceback (most recent call last):
+  File "/mnt/q/gw_evidence_net/scripts/07_train.py", line 170, in <module>
+    net.MODELS.mkdir(exist_ok=True)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 1012, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/q/gw_evidence_net/models/trials/bands/injections'

@@ -1,0 +1,20 @@
+﻿whitened signals: (12000, 3, 8033) to fit, (2100, 3, 8033) to test
+H1 n=100: lost fraction median 3.9e-03, 99% 4.3e-02, max 1.6e-01; lost SNR^2 at the event's SNR^2 (161): median 0.634, 99% 6.846
+H1 n=200: lost fraction median 9.6e-05, 99% 4.5e-03, max 6.3e-02; lost SNR^2 at the event's SNR^2 (161): median 0.015, 99% 0.725
+H1 n=300: lost fraction median 3.8e-06, 99% 5.0e-04, max 2.4e-02; lost SNR^2 at the event's SNR^2 (161): median 0.001, 99% 0.080
+H1 n=400: lost fraction median 9.0e-08, 99% 1.4e-05, max 4.3e-04; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.002
+H1 n=600: lost fraction median 0.0e+00, 99% 3.5e-06, max 9.4e-05; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.001
+H1 n=800: lost fraction median 0.0e+00, 99% 2.0e-06, max 7.5e-05; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.000
+L1 n=100: lost fraction median 6.7e-03, 99% 6.2e-02, max 5.6e-01; lost SNR^2 at the event's SNR^2 (161): median 1.084, 99% 9.960
+L1 n=200: lost fraction median 1.7e-04, 99% 7.3e-03, max 1.0e-01; lost SNR^2 at the event's SNR^2 (161): median 0.028, 99% 1.177
+L1 n=300: lost fraction median 4.7e-06, 99% 8.1e-04, max 5.4e-02; lost SNR^2 at the event's SNR^2 (161): median 0.001, 99% 0.131
+L1 n=400: lost fraction median 7.6e-08, 99% 1.5e-05, max 8.5e-04; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.002
+L1 n=600: lost fraction median 0.0e+00, 99% 3.2e-06, max 7.8e-05; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.001
+L1 n=800: lost fraction median 0.0e+00, 99% 1.8e-06, max 6.3e-05; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.000
+V1 n=100: lost fraction median 4.3e-03, 99% 4.6e-02, max 1.6e-01; lost SNR^2 at the event's SNR^2 (161): median 0.685, 99% 7.377
+V1 n=200: lost fraction median 1.8e-04, 99% 5.6e-03, max 1.0e-01; lost SNR^2 at the event's SNR^2 (161): median 0.028, 99% 0.908
+V1 n=300: lost fraction median 3.5e-06, 99% 6.0e-04, max 4.6e-02; lost SNR^2 at the event's SNR^2 (161): median 0.001, 99% 0.097
+V1 n=400: lost fraction median 8.9e-08, 99% 1.3e-05, max 8.7e-04; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.002
+V1 n=600: lost fraction median 0.0e+00, 99% 3.0e-06, max 5.8e-04; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.000
+V1 n=800: lost fraction median 0.0e+00, 99% 1.8e-06, max 4.7e-04; lost SNR^2 at the event's SNR^2 (161): median 0.000, 99% 0.000
+saved /mnt/q/gw_evidence_net/data/basis.npz

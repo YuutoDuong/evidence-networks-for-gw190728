@@ -1,0 +1,24 @@
+0 of 4000 simulated signals non-finite, dropped
+0 of 1000 simulated signals non-finite, dropped
+{
+ "event": {
+  "agnostic HL": -2.8930742740631104
+ },
+ "null": {
+  "agnostic HL": {
+   "realisations": 12000,
+   "median": -3.319096803665161,
+   "sd": 1.240358829498291,
+   "fap": 0.33358333333333334,
+   "fap_error": 0.0052724388200443935
+  }
+ },
+ "power": {
+  "agnostic HL": {
+   "above_null_90": 0.535,
+   "above_null_99": 0.135,
+   "cloud_median": -1.7045971155166626
+  }
+ },
+ "virgo_slides": {}
+}

@@ -1,0 +1,5 @@
+agnostic HL seed 0: 950000 training and 50000 validation signals, basis 400, noise segments per detector (train) [1573, 2576]
+epoch 5: train loss 0.6074, validation loss 0.9873, 1.2 min
+epoch 10: train loss 0.4371, validation loss 1.1055, 2.1 min
+epoch 15: train loss 0.3768, validation loss 1.0619, 3.0 min
+epoch 20: train loss 0.3409, validation loss 1.1461, 3.8 min

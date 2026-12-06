@@ -1,0 +1,40 @@
+--- box
+"event"
+--- corrections
+{
+ "mass_cut_offset": 0.18037265713322143,
+ "box_agnostic": -0.07761299968560698,
+ "agnostic": 0.10275965744761445,
+ "box_superradiance": -0.08861495530866781,
+ "superradiance": 0.09175770182455362
+}
+--- calibration
+{
+ "agnostic HL": {
+  "networks": 1,
+  "validation_samples": 30000,
+  "gaussian": {
+   "coverage_chi2_per_bin": 0.9082790681059774,
+   "loud_samples": 4052,
+   "loud_coverage_chi2_per_bin": 1.373382136103121,
+   "seed_spread_median": 0.0,
+   "seed_spread_90": 0.0
+  },
+  "real": {
+   "coverage_chi2_per_bin": 2.2362138613890647,
+   "loud_samples": 14908,
+   "loud_coverage_chi2_per_bin": 2.3371051118031745,
+   "seed_spread_median": 0.0,
+   "seed_spread_90": 0.0
+  }
+ }
+}
+--- event
+{
+ "agnostic HL": {
+  "network_lnb": -2.8930742740631104,
+  "seed_spread": 0.0,
+  "exact_lnb": -0.5969764850802051,
+  "exact_err": 0.23460634896313354
+ }
+}

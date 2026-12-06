@@ -1,0 +1,4 @@
+﻿H1: 3481 segments (1573 train, 1908 test), 47 vetoed above power 1608; coefficient variance median 2.02, max 2.75 (white noise: 2)
+L1: 5491 segments (2576 train, 2915 test), 75 vetoed above power 1762; coefficient variance median 2.11, max 3.90 (white noise: 2)
+V1: 4120 segments (1910 train, 2210 test), 5 vetoed above power 1604; coefficient variance median 2.00, max 2.41 (white noise: 2)
+saved data/noise.npz

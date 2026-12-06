@@ -1,0 +1,66 @@
+﻿vacuum block 0: 2000 signals in 20 s
+agnostic block 0: 2000 signals in 20 s
+superradiance block 0: 2000 signals in 19 s
+done
+agnostic HL seed 0: 3800 training and 200 validation signals, basis 400, noise segments per detector (train) [1573, 2576]
+epoch 2: train loss 0.7575, validation loss 0.8877, 0.0 min
+saved /mnt/q/gw_evidence_net/models/agnostic_HL_s0.pt
+agnostic HLV seed 0: 3800 training and 200 validation signals, basis 400, noise segments per detector (train) [1573, 2576, 1910]
+epoch 2: train loss 1.7600, validation loss 0.9236, 0.0 min
+saved /mnt/q/gw_evidence_net/models/agnostic_HLV_s0.pt
+--- corrections
+{
+ "mass_cut_offset": 0.18037265713322143,
+ "box_agnostic": -0.07761299968560698,
+ "agnostic": 0.10275965744761445,
+ "box_superradiance": -0.08861495530866781,
+ "superradiance": 0.09175770182455362
+}
+--- calibration
+{
+ "agnostic HLV": {
+  "networks": 1,
+  "validation_samples": 200,
+  "coverage_chi2_per_bin": 26.363689077474543,
+  "seed_spread_median": 0.0,
+  "seed_spread_90": 0.0
+ },
+ "agnostic HL": {
+  "networks": 1,
+  "validation_samples": 200,
+  "coverage_chi2_per_bin": 21.46930785410328,
+  "seed_spread_median": 0.0,
+  "seed_spread_90": 0.0
+ }
+}
+--- injections
+{
+ "agnostic HL": {
+  "injections": 59,
+  "reliable": 59,
+  "median_difference": 3.8560533604369716,
+  "rms_difference": 4.272701767207114,
+  "correlation": 0.1034306503402995
+ },
+ "agnostic HLV": {
+  "injections": 59,
+  "reliable": 55,
+  "median_difference": 1.0082403458774656,
+  "rms_difference": 2.7876544990644616,
+  "correlation": 0.0705702342215079
+ }
+}
+--- event
+{
+ "agnostic HLV": {
+  "network_lnb": -0.49566757678985596,
+  "seed_spread": 0.0,
+  "exact_lnb": 0.485016787728148
+ },
+ "agnostic HL": {
+  "network_lnb": 1.461742877960205,
+  "seed_spread": 0.0,
+  "exact_lnb": -0.5969764850802051
+ }
+}
+REHEARSAL DONE

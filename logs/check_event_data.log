@@ -1,0 +1,12 @@
+maximum-likelihood sample 5026: log L 82.84
+H1: optimal SNR 7.31 in band, 7.31 compressed; matched-filter SNR 7.90 (|.| 7.92); bilby optimal_snr 7.31, matched_filter_snr 7.90+0.53j; noise power after subtracting the signal 1.017 of white
+L1: optimal SNR 11.43 in band, 11.43 compressed; matched-filter SNR 10.77 (|.| 10.82); bilby optimal_snr 11.43, matched_filter_snr 10.78+0.98j; noise power after subtracting the signal 1.037 of white
+V1: optimal SNR 2.21 in band, 2.21 compressed; matched-filter SNR 1.77 (|.| 1.96); bilby ; noise power after subtracting the signal 0.929 of white
+gw190728_vacuum: P(box | d) = 1.0000 of 5027 samples
+gw190728_env: P(box | d) = 0.9991 of 5708 samples
+gw190728_env_seed1: P(box | d) = 0.9998 of 5612 samples
+gw190728_env_seed2: P(box | d) = 0.9998 of 5450 samples
+gw190728_env_rho_max2e8: P(box | d) = 0.9998 of 5361 samples
+gw190728_env_sr_eq9_taud1e6_rho2e8: P(box | d) = 1.0000 of 5573 samples
+gw190728_vacuum_hlv: P(box | d) = 1.0000 of 5552 samples
+gw190728_env_hlv: P(box | d) = 1.0000 of 6025 samples
