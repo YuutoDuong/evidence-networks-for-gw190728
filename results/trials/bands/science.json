@@ -1,0 +1,22 @@
+{
+ "event": {
+  "agnostic HL": -4.8606157302856445
+ },
+ "null": {
+  "agnostic HL": {
+   "realisations": 12000,
+   "median": -4.213719367980957,
+   "sd": 1.1516717672348022,
+   "fap": 0.793,
+   "fap_error": 0.008129165598838133
+  }
+ },
+ "power": {
+  "agnostic HL": {
+   "above_null_90": 0.806,
+   "above_null_99": 0.376,
+   "cloud_median": -0.924310028553009
+  }
+ },
+ "virgo_slides": {}
+}

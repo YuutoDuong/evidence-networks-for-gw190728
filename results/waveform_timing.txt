@@ -1,0 +1,2 @@
+vacuum: 21.9 ms per waveform | fs=4096 f_low=20.0 n_freq=16385
+cloud: 27.1 ms per waveform | fs=4096 f_low=20.0 n_freq=16385

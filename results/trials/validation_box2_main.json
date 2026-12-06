@@ -1,0 +1,721 @@
+{
+ "corrections": {
+  "mass_cut_offset": 0.18037265713322143,
+  "box_agnostic": -0.07761299968560698,
+  "agnostic": 0.10275965744761445,
+  "box_superradiance": -0.08861495530866781,
+  "superradiance": 0.09175770182455362
+ },
+ "calibration": {
+  "agnostic HL": {
+   "networks": 1,
+   "validation_samples": 30000,
+   "gaussian": {
+    "coverage_chi2_per_bin": 0.9987792522635062,
+    "loud_samples": 4052,
+    "loud_coverage_chi2_per_bin": 1.040559509605182,
+    "seed_spread_median": 0.0,
+    "seed_spread_90": 0.0
+   },
+   "real": {
+    "coverage_chi2_per_bin": 1.1134435332947932,
+    "loud_samples": 14908,
+    "loud_coverage_chi2_per_bin": 1.5750364392655456,
+    "seed_spread_median": 0.0,
+    "seed_spread_90": 0.0
+   }
+  }
+ },
+ "injections": {
+  "agnostic HL": {
+   "injections": 59,
+   "reliable": 59,
+   "median_difference": 0.5067071995482997,
+   "rms_difference": 2.608697221655132,
+   "correlation": 0.3998367343427477,
+   "vacuum": {
+    "n": 49,
+    "median_difference": 0.6995977274392948,
+    "rms_difference": 1.7247250778170518
+   },
+   "cloud": {
+    "n": 10,
+    "median_difference": -4.424798366157875,
+    "rms_difference": 5.0572088878500985
+   }
+  }
+ },
+ "event": {
+  "agnostic HL": {
+   "network_lnb": -4.566920757293701,
+   "seed_spread": 0.0,
+   "exact_lnb": -0.5969764850802051,
+   "exact_err": 0.23460634896313354
+  }
+ },
+ "injection_rows": [
+  {
+   "campaign": "vacuum",
+   "key": "inj000",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.48689764738082886,
+   "seed_spread": 0.0,
+   "exact_lnb": -0.4679317926613015,
+   "ess": 843.8859143561774,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj001",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.5264599323272705,
+   "seed_spread": 0.0,
+   "exact_lnb": -2.9861743224802644,
+   "ess": 893.3776649375773,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj002",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.6833817958831787,
+   "seed_spread": 0.0,
+   "exact_lnb": -4.871436795457311,
+   "ess": 945.9801676406297,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj003",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.7163188457489014,
+   "seed_spread": 0.0,
+   "exact_lnb": -2.046292950178367,
+   "ess": 972.0038154699163,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj004",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.5947765707969666,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.1702086790220796,
+   "ess": 719.0652131819699,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj005",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.128096103668213,
+   "seed_spread": 0.0,
+   "exact_lnb": -5.865707166825058,
+   "ess": 957.7244175885673,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj006",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -5.044447422027588,
+   "seed_spread": 0.0,
+   "exact_lnb": -5.308986083936515,
+   "ess": 963.9129335571307,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj007",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.364283800125122,
+   "seed_spread": 0.0,
+   "exact_lnb": -3.2850144269079187,
+   "ess": 765.6973201543508,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj008",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.3714792728424072,
+   "seed_spread": 0.0,
+   "exact_lnb": -4.017078244241174,
+   "ess": 908.3622483391405,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj009",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.595301628112793,
+   "seed_spread": 0.0,
+   "exact_lnb": -0.7695317897497893,
+   "ess": 745.9303745912346,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj010",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.4869604706764221,
+   "seed_spread": 0.0,
+   "exact_lnb": 0.3027308701737917,
+   "ess": 887.4011680642292,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj011",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.3423221111297607,
+   "seed_spread": 0.0,
+   "exact_lnb": -4.567969468252312,
+   "ess": 843.2250348201775,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj012",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.5595505237579346,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.788648307226294,
+   "ess": 854.8382520140401,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj013",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.346684992313385,
+   "seed_spread": 0.0,
+   "exact_lnb": -0.6432056004752389,
+   "ess": 925.9704467564266,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj014",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.21433424949646,
+   "seed_spread": 0.0,
+   "exact_lnb": -4.018120833255279,
+   "ess": 891.0508364296376,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj015",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -4.459630012512207,
+   "seed_spread": 0.0,
+   "exact_lnb": -5.149224953570564,
+   "ess": 951.7395630709832,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj016",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.7603583335876465,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.2650444647126,
+   "ess": 808.7677459187278,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj017",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.16798141598701477,
+   "seed_spread": 0.0,
+   "exact_lnb": 0.47769744677028086,
+   "ess": 785.2495606239602,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj018",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.9189155697822571,
+   "seed_spread": 0.0,
+   "exact_lnb": -3.0075911927680585,
+   "ess": 806.7322556491572,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj019",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.078974485397339,
+   "seed_spread": 0.0,
+   "exact_lnb": -4.1618145236545105,
+   "ess": 922.3339029427184,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj020",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.916049003601074,
+   "seed_spread": 0.0,
+   "exact_lnb": -3.17366566398884,
+   "ess": 895.0082354652444,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj021",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.7991153597831726,
+   "seed_spread": 0.0,
+   "exact_lnb": -2.3091588919098007,
+   "ess": 681.7333801790445,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj022",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.9855499267578125,
+   "seed_spread": 0.0,
+   "exact_lnb": -5.782878670962572,
+   "ess": 943.7221005172287,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj023",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.363776922225952,
+   "seed_spread": 0.0,
+   "exact_lnb": -4.786608105639215,
+   "ess": 958.4516123445202,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj024",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.115936040878296,
+   "seed_spread": 0.0,
+   "exact_lnb": -3.526126518631981,
+   "ess": 959.1108772367622,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj025",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.2858622074127197,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.8088478576002394,
+   "ess": 904.7128260904373,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj026",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.29661861062049866,
+   "seed_spread": 0.0,
+   "exact_lnb": -5.18162551324819,
+   "ess": 956.288785573175,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj027",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.872771978378296,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.7417413916893287,
+   "ess": 875.5234400215159,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj028",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.654406726360321,
+   "seed_spread": 0.0,
+   "exact_lnb": 240.08373039344846,
+   "ess": 1.5162238363643052,
+   "vetoed": true
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj029",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.774052381515503,
+   "seed_spread": 0.0,
+   "exact_lnb": -2.2807595810638026,
+   "ess": 182.0945465313441,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj030",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.30206751823425293,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.1118956750625961,
+   "ess": 894.7322385822976,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj031",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.621396780014038,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.6499384508107773,
+   "ess": 587.3818102285445,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj032",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.9202687740325928,
+   "seed_spread": 0.0,
+   "exact_lnb": -0.32902670062791856,
+   "ess": 897.0206319975863,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj033",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.6859480738639832,
+   "seed_spread": 0.0,
+   "exact_lnb": -5.033852699799508,
+   "ess": 938.6644399178742,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj034",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.8187315464019775,
+   "seed_spread": 0.0,
+   "exact_lnb": -2.5296069515435824,
+   "ess": 900.7879607952226,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj035",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.3415064811706543,
+   "seed_spread": 0.0,
+   "exact_lnb": -3.4824715777041724,
+   "ess": 861.7259887177876,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj036",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.11677120625972748,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.4808536150859886,
+   "ess": 887.9174906834489,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj037",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.3488452434539795,
+   "seed_spread": 0.0,
+   "exact_lnb": -3.597941654040523,
+   "ess": 532.6363404479491,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj038",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -5.877804756164551,
+   "seed_spread": 0.0,
+   "exact_lnb": -5.212759785577117,
+   "ess": 960.3821205406255,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj039",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -0.7883450388908386,
+   "seed_spread": 0.0,
+   "exact_lnb": 0.05819681535907023,
+   "ess": 927.7929633239546,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj040",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.6526169776916504,
+   "seed_spread": 0.0,
+   "exact_lnb": -3.5152428511257034,
+   "ess": 926.3009166719229,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj041",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.5849454402923584,
+   "seed_spread": 0.0,
+   "exact_lnb": -2.2845431677316532,
+   "ess": 937.0609203650012,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj042",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.7661664485931396,
+   "seed_spread": 0.0,
+   "exact_lnb": -0.8531754966799503,
+   "ess": 635.7089349323314,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj043",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.12873032689094543,
+   "seed_spread": 0.0,
+   "exact_lnb": -2.257192677226312,
+   "ess": 762.6546621390888,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj044",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.5950402021408081,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.9956536380461052,
+   "ess": 829.0647180109331,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj045",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.401752233505249,
+   "seed_spread": 0.0,
+   "exact_lnb": -3.5592043900007133,
+   "ess": 892.7353824296488,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj046",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.974458932876587,
+   "seed_spread": 0.0,
+   "exact_lnb": -4.267034017005398,
+   "ess": 909.1066309332299,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj047",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.006327807903289795,
+   "seed_spread": 0.0,
+   "exact_lnb": -0.12671088053791152,
+   "ess": 730.8943747282525,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj048",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.1743125915527344,
+   "seed_spread": 0.0,
+   "exact_lnb": -4.21671226140931,
+   "ess": 892.5718613770536,
+   "vetoed": false
+  },
+  {
+   "campaign": "vacuum",
+   "key": "inj049",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 0.541723370552063,
+   "seed_spread": 0.0,
+   "exact_lnb": 0.021417995968323,
+   "ess": 881.9664804532789,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj001",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.025967836380005,
+   "seed_spread": 0.0,
+   "exact_lnb": -0.7131839448749537,
+   "ess": 865.8509018404532,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj002",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.534071683883667,
+   "seed_spread": 0.0,
+   "exact_lnb": 0.0009063998248444727,
+   "ess": 907.9470913120375,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj003",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.003350019454956,
+   "seed_spread": 0.0,
+   "exact_lnb": 3.7525134130072098,
+   "ess": 635.898859216824,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj005",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.933088779449463,
+   "seed_spread": 0.0,
+   "exact_lnb": 2.939927424583248,
+   "ess": 938.086587593762,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj008",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.3274509906768799,
+   "seed_spread": 0.0,
+   "exact_lnb": 6.13815715509084,
+   "ess": 517.3968768424099,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj016",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -1.4129211902618408,
+   "seed_spread": 0.0,
+   "exact_lnb": 6.8697989048331065,
+   "ess": 558.5351788457928,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj022",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.5360167026519775,
+   "seed_spread": 0.0,
+   "exact_lnb": 0.5577165972016069,
+   "ess": 800.518030997869,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj024",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -3.0103447437286377,
+   "seed_spread": 0.0,
+   "exact_lnb": -1.4944849451905333,
+   "ess": 962.1746446604859,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj042",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": -2.0086324214935303,
+   "seed_spread": 0.0,
+   "exact_lnb": 4.65968744506502,
+   "ess": 792.623119917458,
+   "vetoed": false
+  },
+  {
+   "campaign": "cloud",
+   "key": "inj043",
+   "cloud": "agnostic",
+   "network": "HL",
+   "network_lnb": 1.8100407123565674,
+   "seed_spread": 0.0,
+   "exact_lnb": 3.4323277831379806,
+   "ess": 809.8736671073506,
+   "vetoed": false
+  }
+ ],
+ "vetoed_injections": [
+  "vacuum inj028"
+ ]
+}

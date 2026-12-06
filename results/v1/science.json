@@ -1,0 +1,76 @@
+{
+ "event": {
+  "agnostic HLV": -3.386229991912842,
+  "agnostic HL": -3.3774831295013428,
+  "superradiance HLV": 1.1517564058303833,
+  "superradiance HL": -0.2466488629579544
+ },
+ "null": {
+  "agnostic HLV": {
+   "realisations": 120000,
+   "median": -3.2480740547180176,
+   "sd": 0.9120309352874756,
+   "fap": 0.5712666666666667,
+   "fap_error": 0.0021818697384480942
+  },
+  "agnostic HL": {
+   "realisations": 120000,
+   "median": -3.428377866744995,
+   "sd": 1.003469467163086,
+   "fap": 0.47526666666666667,
+   "fap_error": 0.0019901144579032525
+  },
+  "superradiance HLV": {
+   "realisations": 120000,
+   "median": -2.11077880859375,
+   "sd": 0.9352960586547852,
+   "fap": 0.010933333333333333,
+   "fap_error": 0.0003018461712712472
+  },
+  "superradiance HL": {
+   "realisations": 120000,
+   "median": -2.246206760406494,
+   "sd": 0.9266800880432129,
+   "fap": 0.04135,
+   "fap_error": 0.0005870122088452108
+  }
+ },
+ "power": {
+  "agnostic HLV": {
+   "above_null_90": 0.6244,
+   "above_null_99": 0.1637,
+   "cloud_median": -1.6716803312301636
+  },
+  "agnostic HL": {
+   "above_null_90": 0.6925,
+   "above_null_99": 0.196,
+   "cloud_median": -1.5674253702163696
+  },
+  "superradiance HLV": {
+   "above_null_90": 0.9059,
+   "above_null_99": 0.5172,
+   "cloud_median": 1.3061846494674683
+  },
+  "superradiance HL": {
+   "above_null_90": 0.9259,
+   "above_null_99": 0.5464,
+   "cloud_median": 1.20878005027771
+  }
+ },
+ "virgo_slides": {
+  "agnostic": {
+   "slides": 4120,
+   "event_rise": -0.008746862411499023,
+   "median_rise": -0.0802375078201294,
+   "p": 0.17475728155339806,
+   "p_error": 0.0065128193519411355
+  },
+  "superradiance": {
+   "slides": 4120,
+   "event_rise": 1.3984052687883377,
+   "median_rise": 1.1329773664474487,
+   "p": 0.14854368932038836,
+   "p_error": 0.006004522755753874
+  }
+ }
+}
