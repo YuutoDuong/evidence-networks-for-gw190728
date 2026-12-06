@@ -2,8 +2,6 @@
 
 > This guide was written for the author while the code was being built. "You" and "your" mean the author and their nested-sampling analysis of GW190728 (the reanalysis-for-gw190728 repository, whose scripts and files it names); paths such as `Q:\` and `/mnt/q/` are the author's machine, Windows with the code run under WSL. Paths in the text are relative to the repository root.
 
-Claude wrote and ran this code on 2026-12-05 and 2026-12-06, at your request, and wrote this guide so you can learn it afterwards. Read it in order with each file open beside it. Every number quoted here comes from a script's output in `logs/` or `results/`. On 2026-12-06 you decided to publish this work only as a GitHub project; its README says that Claude wrote and ran the code. This guide and the checks in Section 8 are how you verify it yourself.
-
 ## 1. The idea in one page
 
 Your nested-sampling analysis computes one Bayes factor per data set, at hours each. That is why the GW190728 background stopped at 15 matched injections and the Virgo test at 140–220 time slides. An evidence network turns the Bayes factor into a function you evaluate in microseconds.
