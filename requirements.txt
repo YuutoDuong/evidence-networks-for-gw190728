@@ -1,0 +1,11 @@
+# Versions the networks were trained with (Python 3.14.4, Ubuntu under WSL2, NVIDIA RTX3050, CUDA 13.0).
+torch==2.13.0
+numpy==2.3.5
+scipy==1.18.0
+bilby==2.8.1
+lalsuite==7.26.15
+gwpy==4.0.1
+gwosc==0.8.3
+h5py==3.16.0
+matplotlib==3.10.9
+# Also needed: scalar_env from my reanalysis for gw190729 (see README.md)
